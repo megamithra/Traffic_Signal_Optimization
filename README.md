@@ -58,6 +58,20 @@ The project includes visual comparisons of traffic queue performance and trainin
 - Multi-intersection traffic optimization
 - Deployment with real-world traffic data
 
+## Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](screenshots/home.png)
+
+### Performance Comparison
+![Performance](screenshots/performance.png)
+
+### Traffic Simulation
+![Traffic Simulation](screenshots/traffic_simulation.png)
+
+### 3D Traffic Analytics
+![3D Analytics](screenshots/3d_analytics.png)
+
 ## Author
 Megamithra
 
